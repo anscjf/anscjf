@@ -13,6 +13,7 @@
 | **기후길 · Resilience GIS**<br>기후 위험과 생활인프라 접근성 분석 | 평상시·폭염·결빙 조건의 보행 접근성을 분석하고 회복 거점의 입지와 대중교통·수요응답형 교통(DRT) 대안을 비교하는 GIS 웹앱입니다. | [GitHub](https://github.com/anscjf/resilience-gis-public)<br>[Live Demo](https://resilience-gis-free.onrender.com/) |
 | **도토리 · dortory**<br>외국인 노동자 주거·통근 지원 | 서천군의 주거 조사 자료 2,459건과 사업장·작업 거점 376곳을 바탕으로 맞춤형 주거 비교, 왕복 통근 경로, 다국어 상담과 담당자 업무 관리를 연결합니다. | [GitHub](https://github.com/anscjf/dortory)<br>[Live Demo](https://dortory-seocheon.vercel.app/) |
 | **한칸 · 할머니, 새로고침!**<br>배리어프리 웹툰과 디지털 주문 체험 | 고령층이 마주하는 키오스크의 어려움을 웹툰으로 다루고 직접 주문해 보는 체험을 연결합니다. 큰 글씨, 고대비, 컷 단위 읽기, 인물별 AI 음성 낭독 및 큰 글씨 PDF를 지원합니다. | [Live Demo](https://hankan-bokja.vercel.app/#home) |
+| **Hear Seoul · 히어서울**<br>청음 공간 중심 서울 여행 플래너 | 서울의 청음 공간·LP 카페·음향 매장을 중심으로 관광지, 식당, 공연·전시를 연결하는 여행 서비스입니다. 지도 기반 코스 편집, 5개 언어 안내, 감상 기록 및 여행 다이어리 PDF 내보내기를 지원합니다. | [Live Demo](https://hear-seoul-local-2026.moonfe12.chatgpt.site/) |
 
 ## Technical Stack
 
